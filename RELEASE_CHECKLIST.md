@@ -2,7 +2,7 @@
 
 - [x] Five compact notebooks authored; code-cell syntax checked.
 - [x] User reported successful execution of notebooks 01–05 on the processing server.
-- [ ] Save executed notebooks and rerun each with a fresh kernel.
+- [x] All five notebooks completed successfully from the cloned repository using the fresh-kernel procedure on 28 November 2026.
 - [ ] Use updated Notebook 03 export numbering: harmonized connectivity is manuscript Figure 5.
 - [ ] Inspect exported figures at publication size, including Figure 6 legend/date separation.
 - [ ] Compare Table 1 and Table A3 values and rounding with the final manuscript.
@@ -27,3 +27,7 @@ These server paths were reported in screenshots/text and have not been inspected
 | 05 | notebook_05/20261128T115440_257256Z |
 
 Confirm these run identifiers against the actual server directories before archival. Keep only the chosen final scientific products in the release inventory; retain other runs privately for traceability.
+
+## Tested analysis environment
+
+Python 3.13.13; analysis-package versions are recorded in `requirements-tested.txt`. This file is not a complete operating-system or original InSAR-processing environment lock.

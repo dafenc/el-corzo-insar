@@ -27,12 +27,12 @@ el-corzo-insar/
 ## Execution
 
 1. Obtain the derived input files listed in `INPUT_INVENTORY.csv` and preserve the folder structure. The nine required derived input files are included in `data_derived/`. No data DOI has been assigned.
-2. Install the analysis dependencies in `requirements.txt`. This is a dependency list, not a frozen environment. The versions actually used on the processing server are captured in each run's `provenance.json`.
+2. Install the tested analysis-package versions with `python -m pip install -r requirements-tested.txt` in a suitable Python 3.13.13 environment. `requirements.txt` provides the unpinned dependency list. This is a dependency list, not a frozen environment. The versions actually used on the processing server are captured in each run's `provenance.json`.
 3. Open Jupyter in the project root and run notebooks 01 through 05, each from a fresh kernel using **Restart Kernel and Run All**. Each notebook can reconstruct its own required state from files.
 4. Check all assertions and the final `Checks passed` message. Save executed notebooks. Review exported PNG/PDF figures before using them in the manuscript.
 5. Each run writes a new timestamped results directory; previous runs are retained. Record the selected publication run in `RELEASE_CHECKLIST.md`.
 
-The user has reported successful sequential execution of all five notebooks on the Jupyter server. A fresh-kernel run of the complete release and inspection of exported publication files remain release checks; local authoring checks only validate notebook structure and code syntax.
+All five notebooks completed successfully in the cloned repository on OpenSARLab on 28 November 2026, following the fresh-kernel execution procedure. Required derived inputs are included in `data_derived/`. Tested analysis-package versions are recorded in `requirements-tested.txt` (Python 3.13.13). This verifies execution in that environment; it does not establish compatibility with every platform or external geodetic accuracy.
 
 ## Notebook coverage
 

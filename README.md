@@ -58,4 +58,8 @@ The input checkpoint manifest describes the historical checkpoint and may includ
 
 ## Licensing and citation
 
-No code or data license has been assigned by this preparation step. The author should choose the code license and confirm redistribution rights for each third-party input before release. Retain source attribution for the official study-area boundary and cartographic products. Add the actual repository release and archival DOI before citing this package.
+The original notebook code and accompanying notebook documentation are licensed under the MIT License; see `LICENSE`.
+
+Files in `data_derived/` are excluded from the MIT License. No additional data reuse license is granted at this stage. Applicable source terms and third-party rights remain in effect.
+
+Retain source attribution for the official study-area boundary and cartographic products. Add the repository release and archival DOI, if assigned, when citing this package.

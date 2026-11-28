@@ -9,5 +9,4 @@ __pycache__/
 .DS_Store
 Thumbs.db
 # Derived data and run outputs are archived separately.
-data_derived/
 results/

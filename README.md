@@ -26,7 +26,7 @@ el-corzo-insar/
 
 ## Execution
 
-1. Obtain the derived input files listed in `INPUT_INVENTORY.csv` and preserve the folder structure. The data are not included in this documentation archive. No public data DOI has been assigned here.
+1. Obtain the derived input files listed in `INPUT_INVENTORY.csv` and preserve the folder structure. The nine required derived input files are included in `data_derived/`. No data DOI has been assigned.
 2. Install the analysis dependencies in `requirements.txt`. This is a dependency list, not a frozen environment. The versions actually used on the processing server are captured in each run's `provenance.json`.
 3. Open Jupyter in the project root and run notebooks 01 through 05, each from a fresh kernel using **Restart Kernel and Run All**. Each notebook can reconstruct its own required state from files.
 4. Check all assertions and the final `Checks passed` message. Save executed notebooks. Review exported PNG/PDF figures before using them in the manuscript.
@@ -52,7 +52,7 @@ Displacement is relative descending LOS. Negative values alone do not imply vert
 
 ## GitHub and archival data
 
-Keep analysis code and documentation in GitHub. Archive the selected derived inputs and final output run(s), with hashes and a file inventory, in a versioned data deposit such as Zenodo; add its actual DOI and retrieval instructions once created. No upload or repository publication has been performed by this package preparation.
+Analysis code, documentation and the nine required derived input files are maintained together in this GitHub repository. Archive the selected derived inputs and final output run(s), with hashes and a file inventory, in a versioned data deposit such as Zenodo; add its actual DOI and retrieval instructions once created. No upload or repository publication has been performed by this package preparation.
 
 The input checkpoint manifest describes the historical checkpoint and may include files outside this compact package. New notebook provenance records describe the files actually consumed and generated.
 

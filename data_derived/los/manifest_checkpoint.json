@@ -1,0 +1,42 @@
+{
+  "checkpoint": "NB06_34Q.67CP",
+  "created_utc": "20261108T234232_871459Z",
+  "files": {
+    "estado_arrays_34q67.npz": {
+      "bytes": 4198386,
+      "sha256": "f5b5830acf9d86a4478dafb6807f265f1fb129190002cba0632383f14417fac1"
+    },
+    "master_harmonized.csv": {
+      "bytes": 1656347,
+      "sha256": "2c2e37d9558edd6e23972341ceb86de93be6205912d501178eb0bbdf3e56fd68"
+    },
+    "metadata_34q67.json": {
+      "bytes": 3510,
+      "sha256": "d16ac4c6ef2b7efacfd00dd4c922fc92794118de573e49775c83fe9bd70c4111"
+    },
+    "summary_34q67a.csv": {
+      "bytes": 260,
+      "sha256": "3b37277cde85574fc67ed3c481d6add933cc0ccaf52d63ec63a35159b3e0aad5"
+    },
+    "summary_34q67b.csv": {
+      "bytes": 172,
+      "sha256": "5d6add2382fedfe751a21e01ffa3b2942ea877b3bc410cedae6957aad6b33799"
+    },
+    "summary_34q67c.csv": {
+      "bytes": 432,
+      "sha256": "19821d57441ba55bcbfd521b2d069859edb86713198fddad4b697303a485797b"
+    },
+    "summary_34q67e.csv": {
+      "bytes": 188,
+      "sha256": "7a7e381ee1d9de16c2b279191a21c5b44f08de6c5a05742b1d3cc1099a493d0f"
+    },
+    "temporal_support.csv": {
+      "bytes": 1804897,
+      "sha256": "5c7ce27c9370259504df679eac5ab017ce804338eb53941afcb5b1408c703b1d"
+    },
+    "velocity_original.csv": {
+      "bytes": 2544012,
+      "sha256": "bdc75ce7a7ac4ecb4bf1223a32d7770bc2a30fff184e868173ad089e7afe02e9"
+    }
+  }
+}

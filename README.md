@@ -52,9 +52,7 @@ Displacement is relative descending LOS. Negative values alone do not imply vert
 
 ## GitHub and archival data
 
-Analysis code, documentation and the nine required derived input files are maintained together in this GitHub repository. Archive the selected derived inputs and final output run(s), with hashes and a file inventory, in a versioned data deposit such as Zenodo; add its actual DOI and retrieval instructions once created. No upload or repository publication has been performed by this package preparation.
-
-The input checkpoint manifest describes the historical checkpoint and may include files outside this compact package. New notebook provenance records describe the files actually consumed and generated.
+Analysis code, documentation and the nine required derived input files are maintained together in this GitHub repository. All five notebooks were successfully executed from a cloned copy on OpenSARLab. Generated outputs are stored separately and are not included in the repository. No archival DOI has been assigned. A versioned archival deposit may be added for the final publication.
 
 ## Licensing and citation
 

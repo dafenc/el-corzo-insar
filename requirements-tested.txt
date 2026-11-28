@@ -1,0 +1,8 @@
+# Analysis dependencies from the successfully tested kernel
+# Python 3.13.13
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+rasterio==1.5.2
+ipython==9.13.0
+ipykernel==7.2.0

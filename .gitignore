@@ -1,0 +1,13 @@
+# Local credentials and caches
+.env
+.env.*
+!.env.example
+.netrc
+*.pem
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Derived data and run outputs are archived separately.
+data_derived/
+results/

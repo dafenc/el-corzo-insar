@@ -1,0 +1,10 @@
+relative_path,role
+data_derived/manifests/P1_DESC_final_161_CSLC_inventory.csv,acquisition inventory
+data_derived/study_area/inside_aoi.npy,AOI raster mask
+data_derived/correlation/nb06_34p_P1_correlation_median.tif,original P1 median correlation and grid
+data_derived/correlation/nb06_34p_P2_correlation_median.tif,original P2 median correlation and grid
+data_derived/correlation/nb06_34p_P3_correlation_median.tif,original P3 median correlation and grid
+data_derived/los/estado_arrays_34q67.npz,L1 dates and series and archived selections and rates
+data_derived/los/master_harmonized.csv,harmonized pixel-level graph diagnostics
+data_derived/los/manifest_checkpoint.json,original checkpoint integrity record
+data_derived/connectivity/34q64c_matriz_maestra_pixeles.csv,pixel-level original versus harmonized connectivity crosswalk

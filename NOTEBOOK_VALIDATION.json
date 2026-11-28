@@ -1,0 +1,27 @@
+[
+  {
+    "file": "01_data_inventory_and_study_area.ipynb",
+    "cells": 13,
+    "code_syntax": "PASS"
+  },
+  {
+    "file": "02_LOS_overview.ipynb",
+    "cells": 13,
+    "code_syntax": "PASS"
+  },
+  {
+    "file": "03_temporal_connectivity.ipynb",
+    "cells": 12,
+    "code_syntax": "PASS"
+  },
+  {
+    "file": "04_period_LOS_rates_and_paired_differences.ipynb",
+    "cells": 12,
+    "code_syntax": "PASS"
+  },
+  {
+    "file": "05_local_LOS_observation_histories.ipynb",
+    "cells": 12,
+    "code_syntax": "PASS"
+  }
+]

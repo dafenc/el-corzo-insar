@@ -1,0 +1,8 @@
+# Analysis-only dependencies; not a frozen processing environment.
+# Versions used in each execution are saved in provenance.json.
+numpy
+pandas
+matplotlib>=3.8
+rasterio
+ipython
+jupyterlab

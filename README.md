@@ -26,7 +26,7 @@ el-corzo-insar/
 
 ## Execution
 
-1. Obtain the derived input files listed in `INPUT_INVENTORY.csv` and preserve the folder structure. The nine required derived input files are included in `data_derived/`. No data DOI has been assigned.
+1. Obtain the derived input files listed in `INPUT_INVENTORY.csv` and preserve the folder structure. The nine required derived input files are included in `data_derived/`.
 2. Install the tested analysis-package versions with `python -m pip install -r requirements-tested.txt` in a suitable Python 3.13.13 environment. `requirements.txt` provides the unpinned dependency list. This is a dependency list, not a frozen environment. The versions actually used on the processing server are captured in each run's `provenance.json`.
 3. Open Jupyter in the project root and run notebooks 01 through 05, each from a fresh kernel using **Restart Kernel and Run All**. Each notebook can reconstruct its own required state from files.
 4. Check all assertions and the final `Checks passed` message. Save executed notebooks. Review exported PNG/PDF figures before using them in the manuscript.
@@ -44,7 +44,12 @@ All five notebooks completed successfully in the cloned repository on OpenSARLab
 | 04 | Manuscript Table 1 core paired-rate comparisons; original/harmonized OLS diagnostics and rate maps |
 | 05 | Manuscript Figure 6 and numerical diagnostics for Table A3; B–P1 15/43-date contrast |
 
-Consult `MANUSCRIPT_COVERAGE.md` for products not yet reconstructed here. Do not claim that these five notebooks reproduce the full processing chain or every manuscript product.
+Consult `MANUSCRIPT_COVERAGE.md` for manuscript products outside the scope of this package. Do not claim that these five notebooks reproduce the full processing chain or every manuscript product.
+
+
+## Publication figure export
+
+`notebooks/PFG_publication_figure_export_v2.ipynb` exports publication versions of Figures 3, 5 and 6 using the analysis notebooks included in this repository. It adjusts figure presentation without introducing new analyses. The cartographic composition of Figure 1 is outside the scope of this package.
 
 ## Interpretation
 

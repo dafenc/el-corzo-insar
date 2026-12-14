@@ -57,7 +57,12 @@ Displacement is relative descending LOS. Negative values alone do not imply vert
 
 ## GitHub and archival data
 
-Analysis code, documentation and the nine required derived input files are maintained together in this GitHub repository. All five notebooks were successfully executed from a cloned copy on OpenSARLab. Generated outputs are stored separately and are not included in the repository. No archival DOI has been assigned. A versioned archival deposit may be added for the final publication.
+Analysis code, documentation and the nine required derived input files are maintained together in this GitHub repository. All five notebooks were successfully executed from a cloned copy on OpenSARLab.
+
+The reproducibility package is publicly archived in Zenodo as version v1.0.0, published on 29 November 2026.
+Version-specific DOI: https://doi.org/10.5281/zenodo.24639868
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.24639867
+The archived release provides a permanent, versioned reference for the reproducibility package associated with the manuscript.
 
 ## Licensing and citation
 
